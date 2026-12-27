@@ -4,12 +4,9 @@ Your haircut, judged by your friends. A website anyone can join with an invite c
 
 ## Put it online
 
-**1. Database (Supabase, free)**
+**1. Database (Supabase, free): already done**
 
-1. Make a project at supabase.com.
-2. Open SQL Editor, paste all of `setup.sql`, and press Run.
-3. Open Project Settings, then API Keys. Copy the publishable key. The project URL looks like `https://abcd1234.supabase.co`.
-4. Put both into `config.js`. Never use a secret or service_role key there.
+The project is called Lineup in your Supabase account, and `config.js` already points to it. To start over with a new project, run `setup.sql` in its SQL Editor and put the new address and publishable key in `config.js`. Never use a secret or service_role key there.
 
 **2. Website (GitHub Pages, free)**
 
